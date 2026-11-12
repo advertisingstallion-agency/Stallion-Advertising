@@ -4,7 +4,7 @@ import {
   CarouselItem,
   CarouselNext,
   CarouselPrevious,
-} from "@/components/ui/carousel";
+} from "@/components/ui/carousel";  
 import Abderrahmane from "../../assets/Abderrahmane.png";
 import Zakaria from "../../assets/zakaria.jpg";
 import Mohamed from "../../assets/Mohamed.jpg";
