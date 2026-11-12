@@ -1,0 +1,268 @@
+{
+  "ads": [
+    {
+      "fiche": [
+        { "label": "Sector", "value": "Language education" },
+        { "label": "Market", "value": "New immigrants to Canada" },
+        {
+          "label": "Built",
+          "value": "Short-form creative, VSL landing page, booking system, sales process"
+        },
+        { "label": "Starting point", "value": "No traffic, no revenue" }
+      ],
+      "tags": ["VSL", "Paid Ads", "Sales System"],
+      "title": "Talk French Canada",
+      "dek": "From a standing start to a booked sales calendar",
+      "paragraphs": [
+        "Talk French Canada teaches French to immigrants building a life in Canada. When they came to us the academy existed, but the demand engine did not — no traffic, no revenue, and no route from someone's curiosity to an enrolment.",
+        "So we built the whole path. Reels did the cold work of finding people who were already looking. A VSL landing page carried the pitch properly instead of asking a paragraph of copy to do it. A booking system moved qualified prospects straight into the calendar, and the sales approach was rebuilt around a simple advantage: nobody arrives on a call without already understanding the offer.",
+        "Six months later the academy was no longer guessing at its month. It was running on a system it could forecast against."
+      ],
+      "stats": [
+        { "value": "$118,200", "label": "Revenue in the first six months" },
+        { "value": "$0", "label": "Revenue when we started" },
+        { "value": "4", "label": "Systems built from scratch" }
+      ]
+    },
+    {
+      "fiche": [
+        { "label": "Sector", "value": "Consumer electronics & POS hardware" },
+        { "label": "Market", "value": "Morocco" },
+        {
+          "label": "Built",
+          "value": "Custom CRM for order status and customer journey tracking"
+        },
+        {
+          "label": "The problem",
+          "value": "Two of the most price-competitive categories in the country"
+        }
+      ],
+      "tags": ["Paid Ads", "Custom CRM", "Sales System"],
+      "title": "Ms Land",
+      "dek": "Winning on tracking in a category that competes on price",
+      "paragraphs": [
+        "Ms Land sells laptops and cash drawers — two of the most contested gadget categories in Morocco, where a buyer can compare five sellers in about a minute and margin gets squeezed from both ends.",
+        "Ads alone were never going to hold that. We built them a custom CRM so every order carried its own record: where the lead came from, which stage the customer was sitting in, and what actually happened after the sale. Once that was visible, the decisions got obvious — pull spend off the traffic that stalled, push it into what closed, and fix the points in the journey where orders were quietly dying.",
+        "Ms Land has sold out its stock twice since we started."
+      ],
+      "stats": [
+        { "value": "10X", "label": "Return on ad spend" },
+        { "value": "2", "label": "Full stock sell-outs" }
+      ]
+    },
+    {
+      "fiche": [
+        { "label": "Sector", "value": "Supplements — hair, skin, weight loss" },
+        { "label": "Market", "value": "Women" },
+        {
+          "label": "Built",
+          "value": "Creator testing program, Meta scaling on proven creative, segmented email"
+        },
+        { "label": "Timeframe", "value": "12 months, in three phases" }
+      ],
+      "tags": ["Influencer Marketing", "Paid Ads", "Email Marketing"],
+      "title": "Harmony Cure",
+      "dek": "A creator list that earned its way into the ad account",
+      "paragraphs": [
+        "Harmony Cure sells hair, skin and weight-loss supplements for women — a category where every brand makes the same promise and the buyer has already heard all of it. A standard strategy gets you standard results, which here means none.",
+        "We ran the first six months as a testing program instead: work through as many creators as possible and find the ones whose content converted on its own, without spend behind it. That produced a list, and the list became the raw material for everything after. The winning creators went into Meta as paid creative, so scale was built on assets that had already proven themselves for free rather than on guesses about what might work.",
+        "With traffic compounding, we segmented the email list by buying behaviour and ran campaigns against it. Twelve months of that sequence returned $115,000."
+      ],
+      "stats": [
+        { "value": "$115,000", "label": "Revenue in 12 months" },
+        { "value": "6", "label": "Months of creator testing before scaling" },
+        { "value": "3", "label": "Channels compounding on one creative list" }
+      ]
+    },
+    {
+      "fiche": [
+        { "label": "Sector", "value": "Adventure & leisure rentals" },
+        { "label": "Market", "value": "Morocco" },
+        {
+          "label": "Built",
+          "value": "Paid acquisition mapped to CRM demand data"
+        },
+        { "label": "Timeframe", "value": "One month" }
+      ],
+      "tags": ["Paid Ads", "CRM", "Sales System"],
+      "title": "QuadVenture",
+      "dek": "Same fleet, nearly four times the monthly revenue",
+      "paragraphs": [
+        "QuadVenture rents quads and buggies to riders looking for a day out. Before us, the business averaged 55 reservations a month at an average order value of 950 MAD — steady, but spending and pricing as if every day and every machine were the same.",
+        "They weren't. We used the CRM as a demand map: which days filled first, which machines people actually asked for by name, where bookings clustered. Spend went into real demand instead of being spread evenly across the week and the fleet, and packaging followed the same data.",
+        "Inside a single month, reservations more than doubled and average order value rose 79% — taking monthly bookings from 52,250 MAD to 204,000 MAD."
+      ],
+      "stats": [
+        { "value": "55 → 120", "label": "Reservations per month" },
+        { "value": "950 → 1,700", "label": "Average order value, MAD" },
+        { "value": "3.9X", "label": "Monthly booking revenue" }
+      ]
+    },
+    {
+      "fiche": [
+        { "label": "Sector", "value": "Plumbing & electrical services" },
+        { "label": "Market", "value": "Luxembourg" },
+        {
+          "label": "Built",
+          "value": "Google Ads split by urgency — calls for emergencies, forms for quotes"
+        },
+        { "label": "Channel", "value": "Google Ads only" }
+      ],
+      "tags": ["Google Ads", "Lead Generation"],
+      "title": "SOS House",
+      "dek": "Meeting intent at the exact moment it appears",
+      "paragraphs": [
+        "SOS House handles plumbing and electrical work in Luxembourg. Nobody browses for an emergency plumber. They search, and they hire whoever answers first — which makes this a search problem, not an awareness problem.",
+        "We put the whole budget into Google Ads and split the intent in two. Urgent jobs were routed to calls, where response speed decides the sale outright. Less urgent work went to email and forms, where a considered quote wins instead. One channel, two paths, and nothing spent on audiences that were never going to book this week.",
+        "$30,000 of ad spend returned $450,000 in revenue."
+      ],
+      "stats": [
+        { "value": "$450,000", "label": "Revenue generated" },
+        { "value": "$30,000", "label": "Total ad spend" },
+        { "value": "15X", "label": "Return on ad spend" }
+      ]
+    }
+  ],
+  "development": [
+    {
+      "fiche": [
+        { "label": "Type", "value": "Static Website" },
+        { "label": "Sector", "value": "Home repair & maintenance" },
+        { "label": "Market", "value": "Luxembourg" },
+        {
+          "label": "Built",
+          "value": "3-step quote funnel, service pages, blog"
+        }
+      ],
+      "tags": ["Static Website", "Lead Generation", "SEO"],
+      "title": "SOSHouse",
+      "dek": "A home services platform built to convert visitors into quote requests",
+      "paragraphs": [
+        "SOSHouse is a home repair and maintenance service platform built for the Luxembourg market, covering masonry, locksmithing, carpentry, and heating services.",
+        "The site is structured around a lead-generation funnel: a service showcase, a 3-step quote request form (contact info → service selection → project details), a pricing/transparency section highlighting time-based billing with no hidden fees, and a testimonials block to build trust.",
+        "It supports 24/7 emergency contact via phone and email, with dedicated pages for each service category and a blog for content and SEO — built with a clean, mobile-responsive layout focused on converting visitors into quote requests."
+      ],
+      "link": "https://www.sos-house.com/fr"
+    },
+    {
+      "fiche": [
+        { "label": "Type", "value": "Online Store" },
+        { "label": "Sector", "value": "Marble & zellige craftsmanship" },
+        { "label": "Market", "value": "Spain / Morocco" },
+        {
+          "label": "Built",
+          "value": "French-localized Next.js editorial storefront"
+        }
+      ],
+      "tags": ["Online Store", "Next.js", "Brand Site"],
+      "title": "Arte Piedra",
+      "dek": "Heritage over haste — a slow, artisanal brand site for a marble and zellige studio",
+      "paragraphs": [
+        "Arte Piedra is a premium brand site for a marble and hand-crafted Moroccan zellige studio, operating out of Spain since 2014. The design leans into a slow, artisanal positioning — \"Heritage over haste\" — with a philosophy section on craftsmanship, honest materials, and timeless pattern-making.",
+        "It features a curated collections showcase (Marble, Large Formats, Zellij, Mosaics, Finishes & Textures), a \"Material & Craftsmanship\" section walking through the making process with full-bleed imagery, and a newsletter signup for design inspiration content.",
+        "Built as a fully French-localized Next.js site with a minimal, editorial layout — large hero imagery, generous whitespace, and refined typography that matches the luxury materials category."
+      ],
+      "link": "https://arte-piedra.vercel.app/"
+    },
+    {
+      "fiche": [
+        { "label": "Type", "value": "Online Store" },
+        { "label": "Sector", "value": "Luxury skincare e-commerce" },
+        { "label": "Market", "value": "Casablanca / Marrakech, Morocco" },
+        {
+          "label": "Built",
+          "value": "Video hero, cart & wishlist, ISO-certified trust badges"
+        }
+      ],
+      "tags": ["Online Store", "E-commerce", "DTC"],
+      "title": "Anissa Cosmetics",
+      "dek": "A quiet-luxury skincare storefront built on trust and social proof",
+      "paragraphs": [
+        "Anissa Cosmetics is a quiet-luxury skincare e-commerce brand formulated in Morocco, built by a Moroccan-Belgian founding team around three core routines: anti-aging, brightening, and anti-blemish.",
+        "The site is a full storefront with a video hero, scrolling trust badges (clean formulas, natural ingredients, made in Morocco, cruelty-free), category shopping, a gift-with-purchase mechanic on bundle packs, and before/after result sections for each product line.",
+        "Trust is heavily built into the layout — ISO 22716 pharmaceutical certification with a downloadable certificate, a 4.8/5 review aggregate across 35K ratings, and 9 embedded video testimonials from verified customers, alongside a full cart/wishlist system and newsletter signup."
+      ],
+      "link": "https://www.anissacosmetics.com/"
+    },
+    {
+      "fiche": [
+        { "label": "Type", "value": "CRM" },
+        { "label": "Sector", "value": "Internal sales & delivery platform" },
+        { "label": "Stack", "value": "Next.js + Laravel" },
+        {
+          "label": "Built",
+          "value": "Ad attribution, pipeline tracking, margin & close-rate dashboards"
+        }
+      ],
+      "tags": ["CRM", "Next.js", "Laravel"],
+      "title": "Stallion CRM",
+      "dek": "The system running Stallion Advertising's own client acquisition funnel",
+      "paragraphs": [
+        "Stallion CRM is a custom-built sales and delivery platform designed to run Stallion Advertising's full client acquisition funnel — from the moment a lead clicks a paid ad to the day their project is delivered.",
+        "Built with Next.js and Laravel, the system replaces scattered spreadsheets and manual tracking with a single pipeline that captures ad attribution automatically, qualifies leads through a progressive multi-step intake form, and tracks every stage of the sales process: consultation booking, MVP scoping, closing calls, and final delivery.",
+        "The CRM supports two distinct deal tracks — low-ticket builds and high-ticket engagements — within one unified dashboard, surfacing cost per lead, cost of acquisition, close rates by rep, gross margin per project, and conversion rates segmented by market and community."
+      ],
+      "link": "https://stallion-crm-swart.vercel.app/login"
+    },
+    {
+      "fiche": [
+        { "label": "Type", "value": "Platform" },
+        { "label": "Sector", "value": "Ed-tech / exam preparation" },
+        { "label": "Market", "value": "Canada-bound, bilingual (EN/FR)" },
+        {
+          "label": "Built",
+          "value": "Mock tests, oral simulations, tiered pricing, PayPal checkout"
+        }
+      ],
+      "tags": ["Platform", "SaaS", "Ed-tech"],
+      "title": "Talk French Canada",
+      "dek": "A conversion-focused course platform for TEF/TCF Canada exam prep",
+      "paragraphs": [
+        "Talk French Canada is an ed-tech platform helping candidates prepare for the TEF Canada and TCF Canada language exams — required tests for Canadian immigration and CRS score boosts.",
+        "The platform is structured around the exam's four core modules: listening/reading comprehension (mock tests), written expression, and oral expression, each with dedicated courses and expert-corrected feedback — backed by a library of 1000+ practice texts and listening exercises, progress tracking, and live oral simulation sessions.",
+        "Social proof is built in throughout — 15K+ students trained, a 95% success rate, testimonials, and \"trusted by\" logos (Alliance Française, DELF DALF) — built as a conversion-focused SaaS/course platform for the Canadian PR-seeker niche."
+      ],
+      "link": "https://talkfrenchcanada.co/"
+    },
+    {
+      "fiche": [
+        { "label": "Type", "value": "Mobile App / Platform" },
+        { "label": "Sector", "value": "Home-services marketplace" },
+        { "label": "Market", "value": "Casablanca, Morocco" },
+        {
+          "label": "Built",
+          "value": "Next.js + Laravel + PostgreSQL/PostGIS, eligibility engine"
+        }
+      ],
+      "tags": ["Mobile App", "Marketplace", "Next.js"],
+      "title": "SOS House — Casablanca Marketplace",
+      "dek": "An eligibility engine that reconciles an informal artisan economy with formal invoicing",
+      "paragraphs": [
+        "SOS House is a home-services marketplace platform built for the Casablanca market, connecting households and businesses with verified local artisans across plumbing, electrical, locksmith, cleaning, painting, and related trades.",
+        "The core technical challenge was designing an eligibility engine that reconciles Morocco's largely informal artisan economy with the invoicing requirements of professional clients: providers are classified into three verification tiers, and the system strictly enforces that a client's invoice requirement determines which providers can even see or respond to their request.",
+        "Built on Next.js and Laravel with a PostgreSQL/PostGIS data layer, the platform includes a prepaid credit system for lead access, a WhatsApp-first notification pipeline, an AI-assisted mission-completion detection layer, and a full identity-verification pipeline — designed to scale from a single-city pilot toward a broader national rollout."
+      ],
+      "link": "https://so-s-house-platform-phi.vercel.app/"
+    },
+    {
+      "fiche": [
+        { "label": "Type", "value": "SaaS" },
+        { "label": "Sector", "value": "Internal agency operations" },
+        {
+          "label": "Built",
+          "value": "Dashboard, Kanban tasks, Finance, context-aware AI Copilot"
+        },
+        { "label": "Access", "value": "Role-based — Admin, Sales, Dev, Client" }
+      ],
+      "tags": ["SaaS", "Internal Tool", "AI"],
+      "title": "Stallion OS",
+      "dek": "The internal operating system running Stallion Advertising",
+      "paragraphs": [
+        "Stallion OS is a full internal operating system for running Stallion Advertising, built as a dark-themed, dense-data dashboard with a persistent sidebar and a context-aware AI Copilot panel on every screen.",
+        "Core modules include Dashboard (revenue, active clients, KPIs), Users (role-based directory), Projects, Tasks (a kanban board), Finance (revenue by financial year, payment recording), Services, Meetings, Departments, and Chat.",
+        "The standout feature is the AI Copilot sidebar, which is context-aware per module — recognizing which section the user is viewing and offering assistance tied to that specific screen — with role-based permissions (Admin/Sales/Dev/Client) baked into the login flow itself."
+      ],
+      "link": "https://stallion-os-app.vercel.app/signin#chat"
+    }
+  ]
+}
