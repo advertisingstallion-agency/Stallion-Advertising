@@ -14,7 +14,7 @@ import Marwan from "../../assets/Marwan.png";
 import hicham from "../../assets/hicham.png";
 import unknown from "../../assets/unknown.png";
 import badr from "../../assets/badr.png";
-import Said from "../../assets/said.png";
+// import Said from "../../assets/said.png";
 import Anass from "../../assets/anass.png";
 import Salma from "../../assets/SalmaEl Ouarzazi.JPEG";
 import Nada from "../../assets/NadaEz Zorzar.PNG";
@@ -119,13 +119,13 @@ const members = [
     image: Yassmine,
     bio: "Highly motivated sales specialist with a strong focus on lead conversion, negotiation, and building long-term partnerships that fuel business growth.",
   },
-  {
-    id: 13,
-    name: "Said",
-    role: "Senior Software Engineer",
-    image: Said,
-    bio: "Senior software engineer building robust, scalable systems with a strong focus on code quality and engineering best practices.",
-  },
+  // {
+  //   id: 13,
+  //   name: "Said",
+  //   role: "Senior Software Engineer",
+  //   image: Said,
+  //   bio: "Senior software engineer building robust, scalable systems with a strong focus on code quality and engineering best practices.",
+  // },
 ];
 
 function Members() {
